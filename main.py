@@ -8,7 +8,7 @@ characters and the judge compares it against the other entries.
 Craft notes, following what wins one-line bounties like this one:
 - The voice is the tree's own: tired, dry, and done being polite.
 - The grievances are concrete and Christmas-morning specific: kids
-  screaming at 6 a.m., a crooked star, lights that never went off.
+  screaming at 6 a.m., a crooked star, lights still burning.
 - The twist is saved for the last words. The tree was awake at 1 a.m.
   and watched Dad wrap "Santa's" gifts, so its complaint ends as a
   small, family-friendly blackmail: water me or I talk.
@@ -18,9 +18,9 @@ Craft notes, following what wins one-line bounties like this one:
 import os
 
 LINE = (
-    "It's 6 a.m., the kids are screaming, my star's crooked, the lights "
-    "never went off \u2014 and I watched Dad wrap 'Santa's' gifts at "
-    "1 a.m., so water me or I talk."
+    "It's 6 a.m., kids screaming, my star's crooked, lights still "
+    "burning \u2014 I watched Dad wrap 'Santa's' gifts at 1 a.m., "
+    "so water me or I talk."
 )
 
 # Details the line must keep, checked before anything is written out.
